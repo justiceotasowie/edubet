@@ -1,5 +1,5 @@
 // 1. Import your array of sentences from the data file
-import { sentences } from "/text-data/data.js";
+// import { sentences } from "/text-data/data.js";
 
 // 2. Get the <main> element where we’ll put all the sentences
 const main = document.querySelector("main");

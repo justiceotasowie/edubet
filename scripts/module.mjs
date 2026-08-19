@@ -1,4 +1,4 @@
-import { texts } from "/text-data/data.js";
+ import { texts } from "/text-data/data.js";
 
 const divContainer = document.querySelector("#divContainer");
 

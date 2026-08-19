@@ -15,16 +15,16 @@ header, main, nav, footer{
 
 }
 .navigation.show{
+    padding: 20px;
     display: flex;
     background-color: rgb(121, 185, 0);
     gap: 1rem;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
+   
 }
 
 
 .navigation a{
+    padding: 20px;
     display: block;
     text-decoration: none;
     border: 1px solid black;
@@ -56,9 +56,11 @@ header{
     
 }
 
-h1{
+i{
     color: rgb(153, 34, 34);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    justify-self: center;
+    font-size: 2rem;
 }
 
 header button{
@@ -78,23 +80,25 @@ header button:hover{
 
 #divContainer {
     display: flex;
+
     overflow-x: hidden; /* hide scrollbar */
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
-    width: 100%;
-     gap: 2.5rem;
+    gap: 2.5rem;
 
 }
 
 #divContainer section {
-    flex: 0 0 30%; /* each section = full width */
     scroll-snap-align: start;
-    width: 30%;
-    max-height: 200px;
-    display: grid;
-    place-items: center; /* center the text */
+    flex: 0 0 80%;       /* width = 80% of container */
+    height: 200px;       /* fixed height makes rectangle */
     font-size: 2rem;
-    padding: 3rem;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 2rem;
+    display: flex;       /* centers content if you want */
+    align-items: center;
+    justify-content: center;
 }
 main p{
     font-size: 1.5rem;
@@ -104,6 +108,21 @@ main p{
     padding: 10px;
     margin-top: 1rem;
     border: 1px solid #ddd;
+}
+.modelinks{
+    display: grid;
+    justify-content: center;
+    margin-top: 2em;
+    gap: .5em;
+    font-size: 1.5em;
+   
+}
+a{
+    text-decoration: none;
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
 }
 
 

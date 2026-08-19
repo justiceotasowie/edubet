@@ -18,8 +18,10 @@
     .navigation{
     display:flex;
     justify-content: space-evenly;
-    gap: 0.5rem;
-    
+    }
+
+    .navigation a{
+        padding: 10px;
     }
 
     .hamburger{
