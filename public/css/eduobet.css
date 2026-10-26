@@ -53,6 +53,7 @@ header{
     grid-template-columns: 1fr 1fr 1fr auto;
     gap: 2rem;
     border-bottom: 2px solid rgb(153, 34, 34);
+    background-color: yellow
     
 }
 
@@ -80,25 +81,26 @@ header button:hover{
 
 #divContainer {
     display: flex;
-
-    overflow-x: hidden; /* hide scrollbar */
+    overflow-x: auto; /* was hidden - this fixes it */
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     gap: 2.5rem;
-
+    scrollbar-width: none; /* hide scrollbar still */
+    padding: 0 10%; /* so 80% card is centered */
+}
+#divContainer::-webkit-scrollbar {
+    display: none;
 }
 
 #divContainer section {
-    scroll-snap-align: start;
-    flex: 0 0 80%;       /* width = 80% of container */
-    height: 200px;       /* fixed height makes rectangle */
-    font-size: 2rem;
-    border: 1px solid black;
-    border-radius: 10px;
-    padding: 2rem;
-    display: flex;       /* centers content if you want */
-    align-items: center;
-    justify-content: center;
+    flex: 0 0 300px;
+    /* REMOVE height: 200px */
+    aspect-ratio: 1 / 1; /* makes it square - 300/300 */
+    /* OR if you want 300/318: */
+    /* aspect-ratio: 300 / 318; */
+    height: 300px;
+    padding: 0; /* remove padding if you want image to fill */
+    overflow: hidden; /* keeps image inside border-radius */
 }
 main p{
     font-size: 1.5rem;
@@ -125,7 +127,16 @@ a{
     padding: 10px;
 }
 
+a:hover{
+    border-color: red;
+}
 
-
-
+#divContainer section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* THIS IS THE KEY - makes 1:1 fill without stretching */
+    object-position: center;
+    display: block;
+    border-radius: 10px;
+}
 
